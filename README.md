@@ -10,7 +10,7 @@
 <br/>
 
 <!-- Social & Contact Badges -->
-<a href="https://paomstoreblogger.com">
+<a href="https://htunofficial9.github.io/Pa-OAPP-STORE/">
   <img src="https://img.shields.io/badge/Website-Pa--O_App_Store-0A66C2?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" />
 </a>
 <a href="mailto:htunofficial9@gmail.com">
