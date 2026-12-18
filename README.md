@@ -35,7 +35,7 @@
 - မင်္ဂလာပါ! ကျွန်တော်ကတော့ ပအိုဝ်းတိုင်းရင်းသား Android App Developer **HtunOfficial9 (ခွန်အေးထွန်း)** ဖြစ်ပါတယ်။
 - အောက်က Projects တွေကနေ ဆော့ဝဲများကို အခမဲ့ တိုက်ရိုက်ဒေါင်းလုဒ်ဆွဲ Install လုပ်နိုင်ပါတယ်။
 - > 💡 **မှတ်ချက် —** Facebook ထဲမှ ဖွင့်၍ ဒေါင်းမရပါက အပေါ်ညာဘက် (`⋮`) → **Open in Chrome / External browser** နှိပ်ပြီးမှ ဒေါင်းလုဒ်ဆွဲပါ။
-- 📫 Reach me at **htunofficial9@gmail.com** or visit [paomstoreblogger.com](https://paomstoreblogger.com)
+- 📫 Reach me at **htunofficial9@gmail.com** or visit (https://htunofficial9.github.io/Pa-OAPP-STORE/)
 
 ---
 ## 🛠️ Tech Stack
