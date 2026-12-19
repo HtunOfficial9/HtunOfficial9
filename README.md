@@ -5,10 +5,12 @@
 <a href="https://htunofficial9.github.io/Pa-OAPP-STORE/">
 <img src="https://img.shields.io/badge/🌐_PA.O_APP_STORE-Explore-00C78A?style=for-the-badge"/>
 </a>
+<a href="https://www.facebook.com/share/1HhUzyAbwP/">
+<img src="https://img.shields.io/badge/Facebook-Follow_Me-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
+</a>
 <a href="mailto:htunofficial9@gmail.com">
 <img src="https://img.shields.io/badge/📧_CONTACT-Email-0EA5E9?style=for-the-badge"/>
-</a><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1000&color=22D3A6&center=true&vCenter=true&width=600&lines=Android+Application+Developer;Pa-O+Language+Technology;Building+Useful+Mobile+Applications;Dream+%E2%80%A2+Build+%E2%80%A2+Improve" /></div>---
-
+</a><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1000&color=22D3A6&center=true&vCenter=true&width=600&lines=Android+Application+Developer;Pa-O+Language+Technology;Building+Useful+Mobile+Applications;Dream+%E2%80%A2+Build+%E2%80%A2+Improve" /></div>
 👨‍💻 About Me
 
 Hello! I'm HtunOfficial9, an independent Android App Developer and technology creator.
