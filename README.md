@@ -49,9 +49,27 @@ I enjoy building useful mobile applications, exploring new technologies, and cre
 
 </div>---
 
-📊 GitHub Statistics
+📊 Developer Dashboard
 
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=HtunOfficial9&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3A6&icon_color=38BDF8&text_color=CBD5E1" width="100%" /><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HtunOfficial9&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3A6&text_color=CBD5E1" width="100%" /><img src="https://streak-stats.demolab.com?user=HtunOfficial9&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3A6&fire=38BDF8&currStreakLabel=22D3A6" width="100%" /></div>---
+<div align="center">💻 HtunOfficial9
+
+Independent Android App Developer
+
+🌐 "GitHub Profile" (https://github.com/HtunOfficial9)
+
+📦 "Explore All Repositories" (https://github.com/HtunOfficial9?tab=repositories)
+
+🚀 "Explore My Projects" (https://github.com/HtunOfficial9/Pa-OAPP-STORE)
+
+---
+
+💚 My Development Focus
+
+"Kotlin" · "Android" · "Firebase" · "TypeScript" · "AI"
+
+Building Technology for the Pa-O Community
+
+</div>---
 
 🏆 My Developer Goals
 
