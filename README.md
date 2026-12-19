@@ -37,15 +37,37 @@ I enjoy building useful mobile applications, exploring new technologies, and cre
 
 ---
 
-🛠️ Tech Stack
+🛠️ Tech Stack & Developer Tools
 
-<div align="center">Languages
+<div align="center">💻 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=kotlin,typescript,html,css,java" />Platforms & Tools
+<a href="https://kotlinlang.org/"><img src="https://skillicons.dev/icons?i=kotlin" height="65" /></a>
+<a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=typescript" height="65" /></a>
+<a href="https://html.spec.whatwg.org/"><img src="https://skillicons.dev/icons?i=html" height="65" /></a>
+<a href="https://www.w3.org/Style/CSS/"><img src="https://skillicons.dev/icons?i=css" height="65" /></a>
+<a href="https://www.java.com/"><img src="https://skillicons.dev/icons?i=java" height="65" /></a>
 
-<img src="https://skillicons.dev/icons?i=androidstudio,android,firebase,github,git,vscode" />Technologies
+📱 Platforms & Development Tools
 
-"Android Development" "Firebase" "AI Integration" "GitHub Actions" "Web Development" "REST API"
+<a href="https://developer.android.com/studio"><img src="https://skillicons.dev/icons?i=androidstudio" height="65" /></a>
+<a href="https://firebase.google.com/"><img src="https://skillicons.dev/icons?i=firebase" height="65" /></a>
+<a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" height="65" /></a>
+<a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" height="65" /></a>
+<a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" height="65" /></a>
+
+🚀 Technologies & Services
+
+<a href="https://developer.android.com/"><img src="https://img.shields.io/badge/Android_Development-3DDC84?style=for-the-badge&logo=android&logoColor=white" /></a>
+
+<a href="https://firebase.google.com/"><img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" /></a>
+
+<a href="https://ai.google.dev/"><img src="https://img.shields.io/badge/AI_Integration-4285F4?style=for-the-badge&logo=google&logoColor=white" /></a>
+
+<a href="https://github.com/features/actions"><img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" /></a>
+
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTTP"><img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white" /></a>
+
+<a href="https://developer.mozilla.org/en-US/docs/Web"><img src="https://img.shields.io/badge/Web_Development-E34F26?style=for-the-badge&logo=html5&logoColor=white" /></a>
 
 </div>---
 
